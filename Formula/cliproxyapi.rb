@@ -3,27 +3,27 @@ class Cliproxyapi < Formula
   homepage "https://github.com/router-for-me/CLIProxyAPI"
   license "MIT"
 
-  version "8.1.37"
+  version "8.1.38"
 
   on_macos do
     on_intel do
-      url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.37/CLIProxyAPI_8.1.37_darwin_amd64.tar.gz"
-      sha256 "559d9342e5b2956935b7c68ac6b5dab1a399d88b8356f58972a9779a301b3187"
+      url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.38/CLIProxyAPI_8.1.38_darwin_amd64.tar.gz"
+      sha256 "adddb2930503be4761ff7bf6696e74b9c4ac60442e145e885be510ea111be2ce"
     end
     on_arm do
-      url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.37/CLIProxyAPI_8.1.37_darwin_aarch64.tar.gz"
-      sha256 "2b738c49af3e391e7bc6dd64148e03145fa080bd663bc97567dfc5b1aac34537"
+      url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.38/CLIProxyAPI_8.1.38_darwin_aarch64.tar.gz"
+      sha256 "7e32e3f66417e062242dff91dce29736133507a3f31e3767e582f4e0044da5fa"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.37/CLIProxyAPI_8.1.37_linux_amd64.tar.gz"
-      sha256 "e63e89304a3be3a43351acc6a204b6a84b54759ce220fae53e7e99fda5548044"
+      url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.38/CLIProxyAPI_8.1.38_linux_amd64.tar.gz"
+      sha256 "ed473af2e2a0e6f5cc36316dc7c4a8bde63883672d45c4aa46053c8006bb993a"
     end
     on_arm do
-      url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.37/CLIProxyAPI_8.1.37_linux_aarch64.tar.gz"
-      sha256 "d565cb943f420bae23ed3bbc29f9842c93c8fc105b95d52578447209f855e837"
+      url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.38/CLIProxyAPI_8.1.38_linux_aarch64.tar.gz"
+      sha256 "fe4b027680946064e0ac0f7057baa16760dbf2f637e0b88d80e29e42e57059f2"
     end
   end
 
@@ -44,6 +44,6 @@ class Cliproxyapi < Formula
   end
 
   test do
-    assert_match "CLIProxyAPI Version: 8.1.37", shell_output("#{bin}/cliproxyapi version")
+    assert_match "CLIProxyAPI Version: 8.1.38", shell_output("#{bin}/cliproxyapi version")
   end
 end
